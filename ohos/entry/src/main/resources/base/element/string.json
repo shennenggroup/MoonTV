@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "MoonTV影视播放器"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "MoonTV影视播放器主入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "MoonTV"
+    },
+    {
+      "name": "internet_permission",
+      "value": "需要网络权限来搜索和播放影视内容"
+    },
+    {
+      "name": "media_permission",
+      "value": "需要媒体权限来播放视频内容"
+    }
+  ]
+}
